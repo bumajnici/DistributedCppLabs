@@ -4,7 +4,7 @@
 #include "framework.h"
 #include "lab2_app.h"
 
-#include <cmath>
+//#include <cmath>
 #include <commdlg.h>
 #include <vector>
 #include <windowsx.h>
